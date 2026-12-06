@@ -95,3 +95,7 @@ cd vesc_express/app && go run . -once -options /dev/null
 ```
 
 More details: [vesc_express/DOCS.md](vesc_express/DOCS.md)
+
+## 📄 License
+
+[PolyForm Noncommercial 1.0.0](LICENSE) – free for private and other non-commercial use. Commercial use (e.g. selling it, or using it in a commercial product or service) requires my written permission – please [open an issue](https://github.com/Jannik44/ha-vesc/issues) to ask.
